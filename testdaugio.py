@@ -31,12 +31,13 @@ for i in range (1, 4):
 
 # Câu 3 
 
+quantity = int(input("Nhập số thùng hàng hợp lệ: "))
 total_product = 0
 product = 0
 count = 0
 
-while True:
-    product = int(input("Nhập số thùng hàng hợp lệ: "))
+for i in range (1, quantity + 1):
+    product = int(input(f"Nhập số lượng sản phẩm thùng {i}: "))
 
     if product < 0:
         print("Số lượng không hợp lệ, bỏ qua thùng này!")
